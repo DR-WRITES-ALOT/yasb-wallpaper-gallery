@@ -33,3 +33,8 @@ The gallery scans the selected folder for `.jpg`, `.jpeg`, `.png`, `.bmp`, and `
 | Global hotkey | `Ctrl+Alt+N` |
 
 Created by [Sreejith S H](https://github.com/DR-WRITES-ALOT).
+
+
+## Demo
+
+![The wallpaper swatch cycles through thumbnails and applies a wallpaper with a circular reveal](yasb-wallpaper-gallery-demo.gif)
