@@ -2,6 +2,10 @@
 
 A Windows 11 **Windhawk mod** for browsing and switching desktop wallpapers with a keyboard shortcut. It shows a frameless strip of tilted thumbnails, then applies your selection with an optional circular reveal. The gallery is inspired by YASB's wallpaper widget and runs independently of YASB.
 
+![YASB wallpaper gallery showing the wallpaper picker and circular reveal](yasb-wallpaper-gallery-demo.gif)
+
+The mod targets Windows 11. Follow the Windhawk install steps below and set your wallpaper folder before trying the gallery.
+
 ## Install with Windhawk
 
 1. Install [Windhawk](https://windhawk.net/) on Windows 11.
@@ -33,8 +37,3 @@ The gallery scans the selected folder for `.jpg`, `.jpeg`, `.png`, `.bmp`, and `
 | Global hotkey | `Ctrl+Alt+N` |
 
 Created by [Sreejith S H](https://github.com/DR-WRITES-ALOT).
-
-
-## Demo
-
-![The wallpaper swatch cycles through thumbnails and applies a wallpaper with a circular reveal](yasb-wallpaper-gallery-demo.gif)
